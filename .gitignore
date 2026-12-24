@@ -5,3 +5,6 @@ playwright-report/
 *.tsbuildinfo
 .env*
 !.env.example
+.claude/settings.local.json
+CLAUDE.local.md
+gym-os-backup*.json
