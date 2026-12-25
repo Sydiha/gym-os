@@ -14,7 +14,7 @@ description: Run the smallest set of checks that proves a GYM OS change works, a
 | `package*.json`, Vite/TS/Vitest/Playwright config, `public/`, `index.html` | everything CI runs (`.github/workflows/ci.yml`, job `verify`) |
 
 - In Claude cloud, do not install a browser: prefix Playwright with `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/opt/pw-browsers/chromium`.
-- For a visible change, also open the built app (`npm run preview`) at a phone width and look at it, in Arabic RTL.
+- For a visible change, also open the built app (`npm run preview`) at phone and desktop widths and look at it, in Arabic RTL, with isolated test data.
 - Never run `scripts/verify-production.mjs` as proof of a branch; it checks the live site.
 - After a failure, rerun only what failed.
 
